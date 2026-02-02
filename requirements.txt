@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+faiss-cpu
+tiktoken
+langchain-community
+langchain-openai
+langchain-experimental
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
